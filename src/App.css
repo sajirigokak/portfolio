@@ -1,0 +1,6 @@
+.App {
+  min-height: 100vh;
+  background: #faf8f5;
+  position: relative;
+  overflow-x: hidden;
+}
